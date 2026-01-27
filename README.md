@@ -36,17 +36,6 @@ This project uses the following **pre-trained transformer models**:
 
 ---
 
-## 🏗 Architecture Overview
-
-CSV Input │ ▼ Message Sampling │ ▼ Multi-Stage NLP Pipeline ├─ Zero-shot Classification ├─ Sentiment Analysis ├─ Summarization └─ Reply Generation │ ▼ Data Enrichment │ ▼ Dashboards & CSV Export
-
----
-
-## 📁 Project Structure
-
-. ├── app.py                  # Streamlit application ├── workflow_data.csv       # Optional default dataset ├── prepare_data.py         # Optional data generation script ├── requirements.txt        # Python dependencies └── README.md               # Project documentation
-
----
 
 ## 📊 Input Data Format
 
