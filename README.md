@@ -1,10 +1,14 @@
 
 ---
 
+<div align="center">
+
 # 🤖 AI Service Desk Automation Assistant
 
 An AI-powered workflow automation dashboard built using **Streamlit** and **pre-trained Hugging Face transformer models**.  
 The application analyzes operational messages (such as IT tickets or support requests) using **inference-only NLP pipelines**, without relying on OpenAI or any paid APIs.
+
+</div>
 
 ---
 
